@@ -1,0 +1,159 @@
+
+.mcq-container {
+    max-width: 800px; 
+    margin: 40px auto;
+    padding: 40px; 
+    background: #ffffff;
+    border-radius: 12px; 
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.progress-text {
+    font-size: 1.1em;
+    color: #6c757d; 
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.question-card {
+    background-color: #f8f9fa; 
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+    margin-bottom: 20px;
+}
+
+.question-card h3 {
+    font-size: 1.5em;
+    color: #343a40;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: left;
+    line-height: 1.4;
+}
+
+/* Options List Layout */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between buttons */
+}
+
+/* Option Button Styling */
+.option-btn {
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    font-size: 1.05em;
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #495057;
+    border: 2px solid #ced4da; /* Subtle border */
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.option-btn:not([disabled]):hover {
+    background-color: #e9ecef;
+    border-color: #007bff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Disabled/Selected State (Styling takes precedence over hover for selected options) */
+.option-btn:disabled {
+    cursor: default;
+    opacity: 1; /* Keep full opacity */
+}
+
+/* Correct/Incorrect Feedback Styles */
+.option-btn.correct { 
+    background-color: #d4edda; /* Light Green */
+    border-color: #28a745; /* Green */
+    font-weight: bold; 
+    color: #155724; 
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.4);
+}
+
+.option-btn.incorrect { 
+    background-color: #f8d7da; /* Light Red */
+    border-color: #dc3545; /* Red */
+    font-weight: bold; 
+    color: #721c24; 
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.4);
+}
+
+/* Feedback Message */
+.feedback-text {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+    /* Remove default margin for cleaner look */
+}
+
+.correct-feedback { 
+    background-color: #28a745; /* Darker Green background for prominence */
+    color: white; /* White text */
+}
+
+.incorrect-feedback { 
+    background-color: #dc3545; /* Darker Red background for prominence */
+    color: white; /* White text */
+}
+
+/* Next Button Alignment */
+.next-btn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    font-size: 1.1em;
+    /* Inherits btn-primary from App.css, which is good */
+}
+
+/* Results View Styling */
+.results-card {
+    padding: 50px;
+}
+
+.results-card h2 {
+    color: #007bff;
+    font-size: 2em;
+}
+
+.score-text {
+    font-size: 2em;
+    color: #28a745;
+    font-weight: bold;
+    display: block;
+    margin: 15px 0 30px;
+}
+
+/* --- Responsiveness (Ensure mobile view remains good) --- */
+@media (max-width: 768px) {
+    .mcq-container {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+    
+    .question-card {
+        padding: 20px;
+    }
+
+    .question-card h3 {
+        font-size: 1.3em;
+    }
+    
+    .option-btn {
+        padding: 12px;
+        font-size: 1em;
+    }
+
+    .results-card {
+        padding: 30px;
+    }
+}

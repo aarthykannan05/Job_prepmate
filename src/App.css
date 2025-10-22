@@ -1,0 +1,98 @@
+
+.home-container {
+    padding: 40px 20px; 
+    max-width: 1000px;
+    margin: 40px auto; 
+    text-align: center;
+    background-color: #ffffff; 
+    border-radius: 15px; 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); 
+}
+
+.hero-title {
+    font-size: 3em;
+    color: #007bff;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 1.3em;
+    color: #555;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+/* Feature Card Container */
+.feature-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px; /* Increased space between cards */
+}
+
+/* Individual Feature Card Style */
+.feature-card-item {
+    flex: 1;
+    padding: 30px;
+    background-color: #f7faff; /* Very light blue background for contrast */
+    border: 1px solid #e0e7ee;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+.feature-card-item:hover {
+    transform: translateY(-8px) scale(1.02); /* More noticeable lift effect */
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.2); /* Blue shadow on hover */
+    background-color: #ffffff;
+}
+
+.card-icon {
+    font-size: 3em; /* Large icon */
+    margin-bottom: 15px;
+    display: block;
+}
+
+.card-title {
+    font-size: 1.4em;
+    color: #343a40;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    color: #6c757d;
+}
+
+/* ================================================= */
+/* RESPONSIVENESS (Mobile First) - No change needed here, just confirming previous rules */
+/* ================================================= */
+
+/* Phones (Up to 600px) */
+@media (max-width: 600px) {
+    /* ... (Existing Header rules) ... */
+
+    .home-container {
+        padding: 20px 10px;
+        margin: 20px auto;
+        box-shadow: none; /* Remove large shadow on small screens */
+    }
+
+    .hero-title {
+        font-size: 2em;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1em;
+        margin-bottom: 30px;
+    }
+
+    /* Home Page: Stack the cards */
+    .feature-cards {
+        flex-direction: column; 
+    }
+    
+    .feature-card-item {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,60 @@
+
+.tracker-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.tracker-form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto; 
+    gap: 15px;
+    align-items: end;
+}
+.applications-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+@media (max-width: 900px) {
+    .tracker-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    
+    .tracker-form button {
+        grid-column: 1 / -1; 
+    }
+    
+    .applications-list {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .tracker-container {
+        padding: 10px;
+        margin: 10px auto;
+    }
+
+    .tracker-form {
+        /* Switch to a single-column layout for phones */
+        grid-template-columns: 1fr;
+    }
+    
+    .application-card {
+        /* Ensure the card takes full width on the smallest screens */
+        width: 100%;
+    }
+    
+    .applications-list {
+        /* Force single column for best view on phones */
+        grid-template-columns: 1fr; 
+        gap: 15px;
+    }
+}
